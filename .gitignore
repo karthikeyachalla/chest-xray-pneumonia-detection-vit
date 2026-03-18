@@ -1,0 +1,61 @@
+# ========================
+# Dataset & Large Files
+# ========================
+chest_xray/
+*.zip
+*.tar.gz
+
+# ========================
+# Model Weights
+# ========================
+*.pth
+*.pt
+*.bin
+*.onnx
+
+# ========================
+# Kaggle Credentials (SENSITIVE)
+# ========================
+kaggle.json
+
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.env
+*.egg-info/
+dist/
+build/
+
+# ========================
+# Jupyter
+# ========================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ========================
+# MLflow
+# ========================
+mlruns/
+mlartifacts/
+
+# ========================
+# macOS
+# ========================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ========================
+# IDEs
+# ========================
+.vscode/
+.idea/
+*.swp
+*.swo
